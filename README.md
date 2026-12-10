@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/navy-thin?ref=github)
 
-![Navy Thin template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25c8c-6032-7759-8d6d-f5ead7caa31b/1796850221455.webp)
+![Navy Thin](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a25c8c-6032-7759-8d6d-f5ead7caa31b/1796850221455.webp)
 
 [Download the sample PDF](navy-thin.pdf)
 
