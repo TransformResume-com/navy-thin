@@ -10,6 +10,14 @@
 
 A modern one-page resume in a single column for software engineers and other technical professionals. The name sits centred at the top in a light, large type with a small-caps title line and rows of contact and link icons below. Navy section titles with a thin rule introduce experience, projects, education, skills and certifications. Roles are bold with the place on the right, and companies in small capitals with dates. A4, no photo.
 
+## Who this is for
+
+A modern one-page resume in a single column for software engineers and other technical professionals.
+
+## Keywords
+
+Navy Thin resume template, Navy Thin resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
